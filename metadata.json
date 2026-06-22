@@ -1,0 +1,6 @@
+{
+  "name": "Daily Bible Blessings",
+  "description": "Daily Bible Blessings is a peaceful digital sanctuary offering daily scriptures, reflections, prayers, curated devotionals, streak tracing, and a personal prayer companion chat powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

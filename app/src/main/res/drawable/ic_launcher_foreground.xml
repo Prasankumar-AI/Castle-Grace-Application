@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. Outer Soft Glow Circle (Thick, Semi-Transparent Gold) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#25E9C349"
+        android:strokeWidth="4.0"
+        android:pathData="M 54, 19 A 35,35 0 1,0 54,89 A 35,35 0 1,0 54,19 Z" />
+
+    <!-- 2. Main Sharp Circle Ring (Rich Metallic Gold) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E9C349"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M 54, 19 A 35,35 0 1,0 54,89 A 35,35 0 1,0 54,19 Z" />
+
+    <!-- 3. Inner Detail Accent Ring (Subtle Glow) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#50FFF2AF"
+        android:strokeWidth="0.8"
+        android:pathData="M 54, 22 A 32,32 0 1,0 54,86 A 32,32 0 1,0 54,22 Z" />
+
+    <!-- 4. Water Base Ripple Lines (Adding depth at bottom of circle) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#80E9C349"
+        android:strokeWidth="1.0"
+        android:strokeLineCap="round"
+        android:pathData="M 28, 71 H 80" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#60E9C349"
+        android:strokeWidth="1.0"
+        android:strokeLineCap="round"
+        android:pathData="M 33, 75 H 75" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#40E9C349"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M 40, 79 H 68" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#25E9C349"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:pathData="M 46, 82 H 62" />
+
+    <!-- 5. Castle Bridge Perspective (Leading to the gate) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 46, 67 L 41, 75" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 62, 67 L 67, 75" />
+
+
+    <!-- 6. Left and Right Outer Wall/Battlements -->
+    <!-- Left outer wall outline -->
+    <path
+        android:fillColor="#150D1517"
+        android:strokeColor="#E9C349"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 32, 67 L 32, 53 H 35 V 56 H 38 V 53 H 40 M 32, 60 H 40" />
+
+    <!-- Right outer wall outline -->
+    <path
+        android:fillColor="#150D1517"
+        android:strokeColor="#E9C349"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 68, 53 H 70 V 56 H 73 V 53 H 76 L 76, 67 M 68, 60 H 76" />
+
+
+    <!-- 7. Left Mid-Tower -->
+    <!-- Tower Walls -->
+    <path
+        android:fillColor="#250D1517"
+        android:strokeColor="#E9C349"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 38, 67 V 43 H 44 V 67" />
+    <!-- Tower Window -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="1.0"
+        android:pathData="M 41, 50 V 54" />
+    <!-- Roof Details -->
+    <path
+        android:fillColor="#350D1517"
+        android:strokeColor="#E9C349"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M 37.5, 43 L 41, 35 L 44.5, 43 Z" />
+    <!-- Flagpole & Waving Flag (Light Highlight Gold) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="1.0"
+        android:strokeLineCap="round"
+        android:pathData="M 41, 35 V 29" />
+    <path
+        android:fillColor="#E9C349"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="0.8"
+        android:strokeLineJoin="round"
+        android:pathData="M 41, 29 L 36.5, 31.2 L 41, 33.5 Z" />
+
+
+    <!-- 8. Right Mid-Tower -->
+    <!-- Tower Walls -->
+    <path
+        android:fillColor="#250D1517"
+        android:strokeColor="#E9C349"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 64, 67 V 43 H 70 V 67" />
+    <!-- Tower Window -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="1.0"
+        android:pathData="M 67, 50 V 54" />
+    <!-- Roof Details -->
+    <path
+        android:fillColor="#350D1517"
+        android:strokeColor="#E9C349"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M 63.5, 43 L 67, 35 L 70.5, 43 Z" />
+    <!-- Flagpole & Waving Flag (Light Highlight Gold) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="1.0"
+        android:strokeLineCap="round"
+        android:pathData="M 67, 35 V 29" />
+    <path
+        android:fillColor="#E9C349"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="0.8"
+        android:strokeLineJoin="round"
+        android:pathData="M 67, 29 L 62.5, 31.2 L 67, 33.5 Z" />
+
+
+    <!-- 9. Centered Main High Tower -->
+    <!-- Tower Walls -->
+    <path
+        android:fillColor="#350D1517"
+        android:strokeColor="#E9C349"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 49, 67 V 33 H 59 V 67" />
+    <!-- Tower Highlight Accents (Vertical line) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="0.8"
+        android:pathData="M 54, 46 V 56" />
+    <!-- Roof Details -->
+    <path
+        android:fillColor="#500D1517"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M 48, 33 L 54, 22 L 60, 33 Z" />
+    <!-- Central Tower flagpole & high waving flag -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 54, 22 V 14" />
+    <path
+        android:fillColor="#E9C349"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="1.0"
+        android:strokeLineJoin="round"
+        android:pathData="M 54, 14 L 48, 17 L 54, 20 Z" />
+
+
+    <!-- 10. Main Arched Gate Entrance (Base walls & door) -->
+    <!-- Outer Arch Frame -->
+    <path
+        android:fillColor="#150D1517"
+        android:strokeColor="#E9C349"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 46, 67 L 46, 55 C 46,49 62,49 62, 55 L 62, 67" />
+
+    <!-- Actual Gate Door Arch -->
+    <path
+        android:fillColor="#300D1517"
+        android:strokeColor="#FFF2AF"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M 49, 67 L 49, 58 C 49,53 59,53 59, 58 L 59, 67" />
+
+    <!-- Center Line dividing the wooden door -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#30FFF2AF"
+        android:strokeWidth="0.8"
+        android:pathData="M 54, 54 V 67" />
+
+</vector>
